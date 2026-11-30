@@ -19,9 +19,9 @@ Reduzir o tempo de triagem em chamados técnicos e auxiliar na coleta de informa
 
 1. Baixe o repositório ou copie a massa desejada para um pendrive de ferramentas.
  
-2. Não **Windows**, execute os arquivos `.bastão` com duplo clique (ou como Administrador para dados completos de hardware).
+2. No **Windows**, execute os arquivos `.bat` com duplo clique (como Administrador para dados completos de hardware).
 
-3. Não **Linux**, conceder permissão de execução e rode no terminal:
-   ```batedor
+3. No **Linux**, conceder permissão de execução e rode no terminal:
+   ```bash
    chmod +x check_sistema.sh
    ./check_sistema.sh
