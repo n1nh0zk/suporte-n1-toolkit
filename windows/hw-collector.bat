@@ -3,13 +3,10 @@ setlocal EnableDelayedExpansion
 chcp 65001 >nul
 title HW-COLLECTOR v1.0 | Suporte N1 & Field Service
 
-:: ============================================================================
 :: Script:      hw-collector.bat
 :: Descricao:   Inventário de Ativos de TI, SO e rede para N1
 :: Autor:       Gemerson Simoes (github.com/n1nh0zk)
 :: Versao:      1.0.0
-:: Licenca:     MIT
-:: ============================================================================
 
 for /f "tokens=2 delims==" %%I in ('wmic os get localdatetime /value 2^>nul') do set "DT=%%I"
 set "TIMESTAMP=%DT:~6,2%/%DT:~4,2%/%DT:~0,4% %DT:~8,2%:%DT:~10,2%:%DT:~12,2%"
