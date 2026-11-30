@@ -4,7 +4,7 @@ Scripts leves e portáteis desenvolvidos para agilizar o diagnóstico inicial, c
 
 ##  Objetivo
 
-Reduzir o tempo de triagem em chamados técnicos e auxiliares na coleta de informações essenciais para o preenchimento de Relatórios de Atendimento Técnico e escalonamento de incidentes.
+Reduzir o tempo de triagem em chamados técnicos e auxiliar na coleta de informações essenciais para o preenchimento de relatórios de atendimento técnico e escalonamento de incidentes.
 
 ##  Scripts Disponíveis
 
