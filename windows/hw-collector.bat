@@ -8,7 +8,6 @@ title hw-collector v1.0 | Suporte N1 & Field Service
 :: Descricao: Automacao de coleta de inventario e triagem tecnica (N1 / RAT)
 :: Autor:     Gemerson Simoes (github.com/n1nh0zk)
 :: Versao:    1.0.0
-:: Licenca:   MIT
 :: ----------------------------------------------------------------------------
 
 for /f "tokens=2 delims==" %%I in ('wmic os get localdatetime /value 2^>nul') do set "DT=%%I"
