@@ -1,16 +1,16 @@
 #  Suporte N1 & Field Service Toolkit
 
-Colecção de scripts leves e portáteis desenvolvidos para agilizar o diagnóstico inicial, coleta de inventário de hardware/sistema e testes de conectividade durante atendimentos técnicos presenciais (Serviço de Campo) e remotos (Suporte N1).
+Scripts leves e portáteis desenvolvidos para agilizar o diagnóstico inicial, coleta de inventário de hardware/sistema e testes de conectividade durante atendimentos técnicos presenciais (Serviço de Campo) e remotos (Suporte N1).
 
 ##  Objetivo
 
-Reduzir o tempo de triagem em chamados técnicos e auxiliares na coleta de informações essenciais para o pré-enchimento de Relatórios de Atendimento Técnico e escalonamento de incidentes.
+Reduzir o tempo de triagem em chamados técnicos e auxiliares na coleta de informações essenciais para o preenchimento de Relatórios de Atendimento Técnico e escalonamento de incidentes.
 
 ##  Scripts Disponíveis
 
 ### Windows
-* **`windows/hw-collector.bat`**: Coleta informações de hardware, número de série da BIOS, modelo da placa-mãe, sistema operacional e configuração básica de rede, exposição na tela ou salvando em ```.texto` sem pendrive.
-* **`windows/n1-netprobe.ps1`**: Executar testes automatizados de gateway padrão, resolução DNS, conectividade externa e experiência de adaptadores ativos.
+* **`windows/hw-collector.bat`**: Coleta informações de hardware, número de série da BIOS, modelo da placa-mãe, sistema operacional e configuração básica de rede, exibindo na tela ou salvando em .txt no diretório/pendrive.
+* **`windows/n1-netprobe.ps1`**: Executar testes automatizados de gateway padrão, resolução DNS, conectividade externa e exibe os adaptadores ativos.
 
 ### Linux
 * **`linux/n1-hostcheck.sh`**: Verifica uso de memória, espaço em disco, interfaces de rede, endereço IP local/externo e serviços essenciais.
